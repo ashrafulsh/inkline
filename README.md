@@ -71,7 +71,7 @@ npm i -D playwright && node tools/store-shots.js  # screenshots + promo tile
 ## Publish to the Chrome Web Store
 
 1. **Developer account**: register at https://chrome.google.com/webstore/devconsole (one-time USD 5 fee paid to Google). Verify your contact email in **Account**.
-2. **Privacy policy**: hosted with GitHub Pages from the `gh-pages` branch at https://srabon444.github.io/inkline/. When `PRIVACY.md` changes, update `index.html` on `gh-pages` to match.
+2. **Privacy policy**: hosted with GitHub Pages from the `gh-pages` branch at https://ashrafulsh.github.io/inkline/. When `PRIVACY.md` changes, update `index.html` on `gh-pages` to match.
 3. **Build**: `./build.sh` → `dist/inkline-1.0.0.zip`.
 4. **Upload**: Developer Dashboard → **New item** → upload the zip.
 5. **Fill the form** from `STORE_LISTING.md`: Store listing, Privacy practices (single purpose, permission justifications, data usage, privacy policy URL), Distribution.
@@ -84,7 +84,7 @@ Bump `version` in `manifest.json`, run `./build.sh`, upload the new zip on the i
 
 ## Support
 
-Open an issue at https://github.com/Srabon444/inkline/issues or email srabon444@gmail.com.
+Open an issue at https://github.com/ashrafulsh/inkline/issues or email srabon444@gmail.com.
 
 ## License
 
