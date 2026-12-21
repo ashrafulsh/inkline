@@ -73,8 +73,8 @@ Gmail is a trademark of Google LLC. Inkline is not affiliated with or endorsed b
 - Small promo tile (440x280): `store/promo-small-440x280.png`
 
 **Official URL:** none
-**Homepage URL:** https://github.com/Srabon444/inkline
-**Support URL:** https://github.com/Srabon444/inkline/issues
+**Homepage URL:** https://github.com/ashrafulsh/inkline
+**Support URL:** https://github.com/ashrafulsh/inkline/issues
 
 ## Privacy practices tab
 
@@ -104,7 +104,7 @@ Leave every other type unticked. Then tick all three certifications:
 - I do not use or transfer user data for purposes that are unrelated to my item's single purpose
 - I do not use or transfer user data to determine creditworthiness or for lending purposes
 
-**Privacy policy URL:** https://srabon444.github.io/inkline/
+**Privacy policy URL:** https://ashrafulsh.github.io/inkline/
 
 ## Distribution tab
 

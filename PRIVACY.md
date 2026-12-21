@@ -37,8 +37,8 @@ Inkline keeps no data, so there is nothing to delete. Removing the extension rem
 
 ## Changes
 
-If this policy changes, the new version is published at https://srabon444.github.io/inkline/ with a new date.
+If this policy changes, the new version is published at https://ashrafulsh.github.io/inkline/ with a new date.
 
 ## Contact
 
-Questions or requests: srabon444@gmail.com, or open an issue at https://github.com/Srabon444/inkline/issues.
+Questions or requests: srabon444@gmail.com, or open an issue at https://github.com/ashrafulsh/inkline/issues.
